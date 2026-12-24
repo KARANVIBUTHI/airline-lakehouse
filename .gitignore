@@ -1,0 +1,5 @@
+.venv/
+.airflow/
+landing/
+__pycache__/
+.DS_Store
